@@ -233,5 +233,9 @@ wallcap/
 MIT (see `LICENSE`).
 
 ## 🙏 Acknowledgments
-- Based on MoPoE‑VAE ideas and public WiFi/CSI research datasets.
-- Thanks to PyTorch Lightning & TorchMetrics teams.
+
+- This repo builds on the paper **“Through-Wall Imaging based on WiFi Channel State Information”** (arXiv:2401.17417) by **Julian Strohmayer, Rafael Sterzinger, Christian Stippel, and Martin Kampel** (TU Wien). :contentReference[oaicite:0]{index=0}
+
+- The model design is inspired by the **MoPoE-VAE** formulation from **“Generalized Multimodal ELBO”** (ICLR 2021) by **Thomas M. Sutter, Imant Daunhawer, and Julia E. Vogt**, and the official MoPoE codebase. :contentReference[oaicite:1]{index=1}
+
+- Thanks to the **PyTorch Lightning** and **TorchMetrics** teams for their libraries and tooling.
